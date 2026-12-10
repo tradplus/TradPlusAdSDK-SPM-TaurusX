@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.19.0")
+            .exact("15.20.0")
         ),
         .package(
             url: "https://github.com/taurusxteam/taurusx-ads-sdk-ios.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPTaurusXAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-TaurusX/releases/download/15.19.0/TPTaurusXAdapter-15.19.0.xcframework.zip",
-            checksum: "990420c3ba9e4b77444ed494b9104c5c50f877471ece5d2687ea8888f1469b74"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-TaurusX/releases/download/15.20.0/TPTaurusXAdapter-15.20.0.xcframework.zip",
+            checksum: "c7f47e8478feb99fa667acd9c48456a1d08c0d32a296a49b6f2eb7fd571e65f4"
         ),
     ]
 )
